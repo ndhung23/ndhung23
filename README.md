@@ -1,16 +1,26 @@
-## Hi there 👋
+### Hi, I'm Hung (Zoxy) 👋
 
-<!--
-**ndhung23/ndhung23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-Stack & Mobile Developer** based in Hanoi, Vietnam.  
+I build end-to-end web platforms, cross-platform mobile apps, and desktop utilities with **TypeScript, React/Next.js, Node.js, Java, and Python**.
 
-Here are some ideas to get you started:
+🌐 **Portfolio:** [ndh23.vercel.app](https://ndh23.vercel.app/) · 💼 **LinkedIn:** [in/dhung2055](https://www.linkedin.com/in/dhung2055/) · 🧩 **LeetCode:** [zoxy23](https://leetcode.com/u/zoxy23/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Featured Projects
+
+| Project | Stack | Links |
+| :--- | :--- | :--- |
+| **EyePosture** — Smart screen wellness assistant & Windows desktop releases | Python, Desktop | [Releases](https://github.com/ndhung23/eyeposture-releases) · [Site](https://eyeposture.vercel.app) |
+| **Nihongo Learning System** — Japanese learning platform for Vietnamese learners | TypeScript | [Repo](https://github.com/ndhung23/nihongo-learning-system) |
+| **HomeCare Service Management** — Domestic service booking & management platform | MERN Stack (JS) | [Repo](https://github.com/ndhung23/HomeCare-Service-Management-System) · [Live](https://thuegiupviec.vercel.app/) |
+| **Home Rental** — Property listing & rental management web app | Next.js, TypeScript, PostgreSQL | [Repo](https://github.com/ndhung23/home_rental) |
+| **ToolKit** — Cross-platform multi-utility app | React Native, Expo | [Repo](https://github.com/ndhung23/ToolKit) · [Live](https://toolkit23.vercel.app/) |
+
+---
+
+### Core Stack
+
+- **Frontend & Mobile:** TypeScript, React, Next.js, React Native (Expo), HTML/CSS
+- **Backend & Languages:** Node.js, Express, Java, Python
+- **Databases & Infra:** PostgreSQL, SQL Server, MongoDB, Supabase, Firebase, Vercel
