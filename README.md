@@ -1,4 +1,4 @@
-### Hi, I'm Hung (Zoxy) 👋
+### Hi, I'm Hung👋
 
 **Full-Stack & Mobile Developer** based in Hanoi, Vietnam.  
 I build end-to-end web platforms, cross-platform mobile apps, and desktop utilities with **TypeScript, React/Next.js, Node.js, Java, and Python**.
