@@ -15,7 +15,7 @@ I build end-to-end web platforms, cross-platform mobile apps, and desktop utilit
 | **Nihongo Learning System** — Japanese learning platform for Vietnamese learners | TypeScript | [Repo](https://github.com/ndhung23/nihongo-learning-system) · [Live](https://tiengnhatvn.io.vn/) |
 | **HomeCare Service Management** — Domestic service booking & management platform | MERN Stack (JS) | [Repo](https://github.com/ndhung23/HomeCare-Service-Management-System) · [Live](https://thuegiupviec.vercel.app/) |
 | **ToolKit** — Cross-platform multi-utility app | React Native, Expo | [Repo](https://github.com/ndhung23/ToolKit) · [Live](https://toolkit23.vercel.app/) |
-| **JLPT Exam** — Collection of Japanese language exam papers (2000–2026) | Serverless | | [Live](https://jlptexam.vercel.app/) |
+| **JLPT Exam** — Collection of Japanese language exam papers (2000–2026) | Serverless | [Live](https://jlptexam.vercel.app/) |
 
 
 ---
