@@ -16,7 +16,7 @@ I build end-to-end web platforms, cross-platform mobile apps, and desktop utilit
 | **HomeCare Service Management** — Domestic service booking & management platform | MERN Stack (JS) | [Repo](https://github.com/ndhung23/HomeCare-Service-Management-System) · [Live](https://thuegiupviec.vercel.app/) |
 | **ToolKit** — Cross-platform multi-utility app | React Native, Expo | [Repo](https://github.com/ndhung23/ToolKit) · [Live](https://toolkit23.vercel.app/) |
 | **JLPT Exam** — Collection of Japanese language exam papers (2000–2026) | Serverless | [Live](https://jlptexam.vercel.app/) |
-
+| **Edit3360** — Embroidery support | TypeScript | [Repo](https://github.com/ndhung23/Edit3360_Studio) · [Live](https://edit3360.vercel.app/) |
 
 ---
 
